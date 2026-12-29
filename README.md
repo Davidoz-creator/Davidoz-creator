@@ -25,7 +25,7 @@ A platform for a UK healthcare recruitment agency: client onboarding, CRM, vacan
 
 - **Backend:** Django 5.2 + Django REST Framework, PostgreSQL, Celery + Redis. Queryset-level tenant isolation, encrypted registration and integration secrets, an immutable audit trail, OpenAPI docs and a 16-state application state machine with explicit guards.
 - **Frontend:** Next.js 15, React 19, TypeScript and Tailwind CSS 4 behind a same-origin proxy, keeping session cookies `httpOnly`.
-- **Quality:** 315 pytest tests covering auth, isolation, workflow, uploads, CRM, background automation and browser flows; GitHub Actions CI for backend tests on PostgreSQL plus frontend typecheck, lint and build; Docker Compose for the full stack.
+- **Quality:** 315 pytest tests passing in GitHub Actions CI on PostgreSQL, covering auth, isolation, workflow, uploads, CRM, background automation and browser flows; frontend typecheck, lint and build; Docker Compose for the full stack.
 - **Guarded automation:** a Playwright-based worker prepares applications from verified client records, captures evidence, and requires a recorded admin decision before any submission. OTP handoff and session rules are covered by tests.
 
 `Python` · `Django` · `DRF` · `PostgreSQL` · `Celery` · `Redis` · `Next.js` · `TypeScript` · `Docker` · `GitHub Actions`
