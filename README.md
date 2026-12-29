@@ -54,7 +54,7 @@ A multi-role healthcare platform with patient, doctor, nurse, pharmacy, laborato
 
 A Python Telegram bot that watches new Solana tokens, filters out obvious junk using transparent scoring and safety checks, and **tracks what happened to every alert afterwards** at 15m, 1h, 6h and 24h so the filter can be measured rather than hyped.
 
-- DexScreener and RugCheck data sources, explicit hard blocks, explainable scores, SQLite persistence and a pytest suite.
+- DexScreener and RugCheck data sources, explicit hard blocks, explainable scores, SQLite persistence, and 8 passing pytest tests in CI.
 - Built around a simple principle: show fewer, better-checked tokens and publish the track record.
 
 `Python` · `Telegram Bot API` · `SQLite` · `pytest`
