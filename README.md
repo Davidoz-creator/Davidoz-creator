@@ -1,0 +1,104 @@
+<div align="center">
+  <img src="assets/banner.svg" alt="David Kuro Zipamone — Backend and Full-Stack Engineer" width="100%" />
+</div>
+
+### Backend & full-stack engineer building reliable, well-tested platforms.
+
+I work mainly with **Python/Django** on the backend and **TypeScript/Next.js** on the frontend. My recent work is in healthcare and recruitment platforms where tenant isolation, auditable workflows, and automation that stays under human control are non-negotiable.
+
+<p>
+  <a href="mailto:ozdgreatone@gmail.com"><img src="https://img.shields.io/badge/Email-ozdgreatone%40gmail.com-0B1729?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/david-o-zipamone-a56713219/"><img src="https://img.shields.io/badge/LinkedIn-David_Zipamone-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@ozdgreatone"><img src="https://img.shields.io/badge/Medium-@ozdgreatone-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <img src="https://img.shields.io/badge/Open_to-Remote_%26_International_Roles-2DD4BF?style=for-the-badge" alt="Open to remote and international roles" />
+</p>
+
+## Selected work
+
+> My strongest recent projects are private client/product repositories. Screenshots use demo data, and I am happy to give a walkthrough or live demo on request.
+
+### Devodata — multi-tenant job-application platform
+
+<img src="assets/devodata-operations.png" alt="Devodata operations console showing active clients, application pipeline and recent activity" width="100%" />
+
+A platform for a UK healthcare recruitment agency: client onboarding, CRM, vacancy discovery, an evidence-based application workflow, and separate client, staff and admin dashboards.
+
+- **Backend:** Django 5.2 + Django REST Framework, PostgreSQL, Celery + Redis. Queryset-level tenant isolation, encrypted registration and integration secrets, an immutable audit trail, OpenAPI docs and a 16-state application state machine with explicit guards.
+- **Frontend:** Next.js 15, React 19, TypeScript and Tailwind CSS 4 behind a same-origin proxy, keeping session cookies `httpOnly`.
+- **Quality:** 315 pytest tests covering auth, isolation, workflow, uploads, CRM, background automation and browser flows; GitHub Actions CI for backend tests on PostgreSQL plus frontend typecheck, lint and build; Docker Compose for the full stack.
+- **Guarded automation:** a Playwright-based worker prepares applications from verified client records, captures evidence, and requires a recorded admin decision before any submission. OTP handoff and session rules are covered by tests.
+
+`Python` · `Django` · `DRF` · `PostgreSQL` · `Celery` · `Redis` · `Next.js` · `TypeScript` · `Docker` · `GitHub Actions`
+
+*Private repository — architecture walkthrough and demo available on request.*
+
+---
+
+### Boamed — connected-care platform
+
+A multi-role healthcare platform with patient, doctor, nurse, pharmacy, laboratory and administrator workspaces.
+
+- **Backend:** Django 5.2 + DRF API across 12 domain apps — accounts and OTP/Google sign-in, provider verification, appointments, encrypted records, vitals alerts, labs, pharmacy orders, payments, notifications and AI assistance.
+- **Security model:** encrypted clinical fields, consent-based `AccessGrant`s, object-level permissions, audit logging, JWT rotation and rate limiting; Django remains the single authority on access.
+- **Web & mobile:** Next.js 16, React 19, TypeScript and Tailwind 4 web app with server-side sessions; Flutter client in Dart (~6,000 lines) consuming the same API.
+- **AI & integrations:** lab-result parsing, drug information, safety and emergency-escalation rules, a provider-abstracted AI assistant (deterministic demo engine by default), and Paystack, Flutterwave and demo payment adapters.
+- **Verified:** **266 backend tests passing**, 8 TypeScript BLE-decoder tests passing, and a successful production web build.
+
+`Python` · `Django` · `DRF` · `PostgreSQL` · `Redis` · `Celery` · `Next.js` · `TypeScript` · `Flutter` · `Dart` · `Docker`
+
+*Private preview — demo and architecture walkthrough available on request.*
+
+---
+
+### Signal Scout — evidence-first Solana token monitor
+
+A Python Telegram bot that watches new Solana tokens, filters out obvious junk using transparent scoring and safety checks, and **tracks what happened to every alert afterwards** at 15m, 1h, 6h and 24h so the filter can be measured rather than hyped.
+
+- DexScreener and RugCheck data sources, explicit hard blocks, explainable scores, SQLite persistence and a pytest suite.
+- Built around a simple principle: show fewer, better-checked tokens and publish the track record.
+
+`Python` · `Telegram Bot API` · `SQLite` · `pytest`
+
+*Private repository — walkthrough available on request.*
+
+---
+
+### Paragon Sports Development Foundation — nonprofit website & donations
+
+A content-managed website and donation flow for a sports development foundation.
+
+- Django 5, Tailwind CSS and vanilla JavaScript with no Node build step.
+- Models for programs, events, stories, partners, volunteers and gallery; Paystack and Flutterwave checkout with webhook verification; PostgreSQL-ready and deployable via Gunicorn.
+
+`Python` · `Django` · `PostgreSQL` · `Tailwind CSS` · `JavaScript`
+
+*Client project — source is private; available to discuss.*
+
+## Toolkit
+
+| | |
+|---|---|
+| **Backend** | Python, Django, Django REST Framework, Celery, Redis, PostgreSQL, SQLite, REST APIs, OpenAPI |
+| **Frontend** | TypeScript, JavaScript, React 19, Next.js (App Router), Tailwind CSS, HTML/CSS |
+| **Mobile** | Dart, Flutter |
+| **AI & automation** | LLM provider adapters (Anthropic, Gemini, OpenAI-compatible), prompt versioning, Playwright, pytest |
+| **Infrastructure** | Docker, Docker Compose, GitHub Actions, Caddy, Cloudflare Workers, Render, Linux/Bash |
+| **Engineering practice** | Multi-tenant isolation, RBAC, field-level encryption, audit logging, automated testing, CI, technical documentation |
+
+**Currently deepening:** Java/Spring Boot and Go for backend breadth, applied AI (RAG with evaluation harnesses), and cloud infrastructure (AWS/Terraform).
+
+## How I work
+
+- **Isolation and least privilege by default.** Access rules live on the server, in one place, and are tested at the boundaries.
+- **Tests are part of the feature.** I write the test that proves the risky behaviour, not just the happy path.
+- **Boring architecture, documented trade-offs.** I prefer a well-structured modular monolith over premature microservices, and I write down why.
+- **AI with guardrails.** Model output is validated, costly actions wait for human approval where it matters, and usage is measured.
+- **Clear history.** Meaningful commits, honest attribution and READMEs that explain how to run and verify the project.
+
+## Let's talk
+
+I'm open to **Senior Backend, Python/Django, Full-Stack, AI Application Engineering and Software Architecture** roles — remote or international.
+
+- Email: [ozdgreatone@gmail.com](mailto:ozdgreatone@gmail.com)
+- LinkedIn: [david-o-zipamone-a56713219](https://www.linkedin.com/in/david-o-zipamone-a56713219/)
+- Location: Woodbridge, Virginia, USA
