@@ -15,7 +15,25 @@ I work mainly with **Python/Django** on the backend and **TypeScript/Next.js** o
 
 ## Selected work
 
-> My strongest recent projects are private client/product repositories. Screenshots use demo data, and I am happy to give a walkthrough or live demo on request.
+> **Public now:** [Relay](#relay--transactional-outbox--signed-webhook-delivery) — a Go event relay with a real test suite and green CI. My other strongest recent projects are private client/product repositories; screenshots use demo data, and I am happy to give a walkthrough or live demo on request.
+
+### Relay — transactional outbox & signed webhook delivery
+
+[![CI](https://github.com/Davidoz-creator/relay/actions/workflows/ci.yml/badge.svg)](https://github.com/Davidoz-creator/relay/actions/workflows/ci.yml)
+[![Go](https://img.shields.io/badge/Go-1.24-00ADD8?logo=go&logoColor=white)](https://github.com/Davidoz-creator/relay)
+
+A small Go service that accepts events over HTTP, writes the event and one delivery per matching subscriber in a single SQLite transaction, and delivers signed webhooks at-least-once.
+
+- **Transactional outbox, no dual-write:** events and deliveries commit atomically; subscriptions match by exact type, `*` or namespace patterns such as `invoice.*`.
+- **Reliable delivery:** leased claims recover after worker crashes; exponential-backoff retries for `5xx`, `408`, `429`, network errors and redirects; permanent `4xx` responses go straight to a dead-letter queue with explicit replay; idempotent ingestion via `Idempotency-Key`.
+- **Trust and operations:** HMAC-SHA256 webhook signatures, replay-safe IDs and attempt headers, Prometheus metrics, health check, graceful shutdown and an independent webhook sink for local demos.
+- **Verified:** 14 test functions (18 cases) against real SQLite and `httptest` servers; `go test -race`, `go vet`, formatting and build are green in GitHub Actions. The README and ADR document why the system is at-least-once, not exactly-once, and where SQLite gives way to Postgres at scale.
+
+`Go` · `SQLite` · `net/http` · `HMAC` · `Docker` · `GitHub Actions`
+
+**[View source and README →](https://github.com/Davidoz-creator/relay)**
+
+---
 
 ### Devodata — multi-tenant job-application platform
 
@@ -78,14 +96,14 @@ A content-managed website and donation flow for a sports development foundation.
 
 | | |
 |---|---|
-| **Backend** | Python, Django, Django REST Framework, Celery, Redis, PostgreSQL, SQLite, REST APIs, OpenAPI |
+| **Backend** | Go, Python, Django, Django REST Framework, Celery, Redis, PostgreSQL, SQLite, REST APIs, OpenAPI |
 | **Frontend** | TypeScript, JavaScript, React 19, Next.js (App Router), Tailwind CSS, HTML/CSS |
 | **Mobile** | Dart, Flutter |
 | **AI & automation** | LLM provider adapters (Anthropic, Gemini, OpenAI-compatible), prompt versioning, Playwright, pytest |
 | **Infrastructure** | Docker, Docker Compose, GitHub Actions, Caddy, Cloudflare Workers, Render, Linux/Bash |
 | **Engineering practice** | Multi-tenant isolation, RBAC, field-level encryption, audit logging, automated testing, CI, technical documentation |
 
-**Currently deepening:** Java/Spring Boot and Go for backend breadth, applied AI (RAG with evaluation harnesses), and cloud infrastructure (AWS/Terraform).
+**Currently deepening:** Java/Spring Boot and Node.js for backend breadth, applied AI (RAG with evaluation harnesses), and cloud infrastructure (AWS/Terraform).
 
 ## How I work
 
