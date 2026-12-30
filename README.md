@@ -15,7 +15,26 @@ I work mainly with **Python/Django** on the backend and **TypeScript/Next.js** o
 
 ## Selected work
 
-> **Public now:** [Relay](#relay--transactional-outbox--signed-webhook-delivery) — a Go event relay with a real test suite and green CI. My other strongest recent projects are private client/product repositories; screenshots use demo data, and I am happy to give a walkthrough or live demo on request.
+> **Public now:** [Neon Apex](https://davidoz-creator.github.io/neon-apex/) — a playable browser racing game — and [Relay](https://github.com/Davidoz-creator/relay), a Go event relay with a tested delivery engine. My other strongest recent projects are private client/product repositories; screenshots use demo data, and I am happy to give a walkthrough or live demo on request.
+
+### Neon Apex — original neon night-city arcade racer · [Play now](https://davidoz-creator.github.io/neon-apex/)
+
+[![CI](https://github.com/Davidoz-creator/neon-apex/actions/workflows/ci.yml/badge.svg)](https://github.com/Davidoz-creator/neon-apex/actions/workflows/ci.yml)
+[![Play](https://img.shields.io/badge/Play-Live-2dd4bf?logo=githubpages&logoColor=white)](https://davidoz-creator.github.io/neon-apex/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Davidoz-creator/neon-apex/blob/main/LICENSE)
+
+![Neon Apex gameplay](assets/neon-apex-gameplay.png)
+
+An original browser racing game built with **Three.js, TypeScript and Vite** — every car, building, texture and sound is generated procedurally, with no copyrighted assets.
+
+- **Play:** weave through four lanes of traffic, chain near misses for up to a x5 combo, manage three shields, burn nitrous and chase a saved personal best.
+- **Feel:** low-poly 3D sports car, scrolling neon skyline, custom sky shader, chase camera with speed-based FOV and impact shake, exhaust flames, speed streaks and a Web Audio engine/crash soundscape.
+- **Engineering:** pure rules module separated from the renderer; 11 Node tests covering physics, nitro, near-miss combos, collisions and spawn logic; strict TypeScript; keyboard + touch controls; responsive HUD; **CI and GitHub Pages deployment green**.
+- **Live:** [davidoz-creator.github.io/neon-apex](https://davidoz-creator.github.io/neon-apex/) · **Source:** [Davidoz-creator/neon-apex](https://github.com/Davidoz-creator/neon-apex)
+
+`TypeScript` · `Three.js` · `WebGL` · `Vite` · `Web Audio` · `Node.js` · `GitHub Actions` · `GitHub Pages`
+
+---
 
 ### Relay — transactional outbox & signed webhook delivery
 
@@ -98,6 +117,7 @@ A content-managed website and donation flow for a sports development foundation.
 |---|---|
 | **Backend** | Go, Python, Django, Django REST Framework, Celery, Redis, PostgreSQL, SQLite, REST APIs, OpenAPI |
 | **Frontend** | TypeScript, JavaScript, React 19, Next.js (App Router), Tailwind CSS, HTML/CSS |
+| **Creative / visual** | Three.js, WebGL, procedural 3D scenes, Web Audio synthesis, Vite |
 | **Mobile** | Dart, Flutter |
 | **AI & automation** | LLM provider adapters (Anthropic, Gemini, OpenAI-compatible), prompt versioning, Playwright, pytest |
 | **Infrastructure** | Docker, Docker Compose, GitHub Actions, Caddy, Cloudflare Workers, Render, Linux/Bash |
