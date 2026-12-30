@@ -27,9 +27,9 @@ I work mainly with **Python/Django** on the backend and **TypeScript/Next.js** o
 
 An original browser racing game built with **Three.js, TypeScript and Vite** — every car, building, texture and sound is generated procedurally, with no copyrighted assets.
 
-- **Play:** weave through four lanes of traffic, chain near misses for up to a x5 combo, manage three shields, burn nitrous and chase a saved personal best.
+- **Play:** weave through four lanes of traffic, chain near misses for up to a x5 combo, manage three shields, burn nitrous and chase a saved personal best. Complete three daily missions, claim credits, unlock paint and upgrade nitrous in the garage.
 - **Feel:** low-poly 3D sports car, scrolling neon skyline, custom sky shader, chase camera with speed-based FOV and impact shake, exhaust flames, speed streaks and a Web Audio engine/crash soundscape.
-- **Engineering:** pure rules module separated from the renderer; 11 Node tests covering physics, nitro, near-miss combos, collisions and spawn logic; strict TypeScript; keyboard + touch controls; responsive HUD; **CI and GitHub Pages deployment green**.
+- **Engineering:** pure rules and progression modules separated from the renderer; 24 Node tests covering physics, nitro tiers, near-miss combos, collisions, spawn logic, daily missions, credits and purchases; strict TypeScript; keyboard + touch controls; responsive HUD and garage; **CI and GitHub Pages deployment green** (v0.2.0 released).
 - **Live:** [davidoz-creator.github.io/neon-apex](https://davidoz-creator.github.io/neon-apex/) · **Source:** [Davidoz-creator/neon-apex](https://github.com/Davidoz-creator/neon-apex)
 
 `TypeScript` · `Three.js` · `WebGL` · `Vite` · `Web Audio` · `Node.js` · `GitHub Actions` · `GitHub Pages`
